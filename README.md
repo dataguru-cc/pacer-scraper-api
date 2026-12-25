@@ -2,14 +2,14 @@
 
 Scrape PACER with a JSON API. This repo has working Python examples for DataGuru's PACER scraper APIs: PACER Docket Details and PACER Docket Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## PACER APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [PACER Docket Details](#pacer-docket-details) | Get a US federal court docket from PACER records in the free RECAP archive, with case name, docket number, court and the 30 most recent docket entries, their filing dates, docket text and document links. | $0.0022 | [https://dataguru.cc/apis/pacer-docket-details/](https://dataguru.cc/apis/pacer-docket-details/) |
-| [PACER Docket Search](#pacer-docket-search) | Search US federal court filings from PACER records in the free RECAP archive by keyword, court, case name, docket number, party or filing date and get up to 20 of the newest matching documents with case names, courts, filing dates, text excerpts and docket links. | $0.0012 | [https://dataguru.cc/apis/pacer-docket-search/](https://dataguru.cc/apis/pacer-docket-search/) |
+| [PACER Docket Details](#pacer-docket-details) | Get a US federal court docket from PACER records in the free RECAP archive, with case name, docket number, court and the 30 most recent docket entries, their filing dates, docket text and document links. | $0.0006 | [https://dataguru.cc/apis/pacer-docket-details/](https://dataguru.cc/apis/pacer-docket-details/) |
+| [PACER Docket Search](#pacer-docket-search) | Search US federal court filings from PACER records in the free RECAP archive by keyword, court, case name, docket number, party or filing date and get up to 20 of the newest matching documents with case names, courts, filing dates, text excerpts and docket links. | $0.0006 | [https://dataguru.cc/apis/pacer-docket-search/](https://dataguru.cc/apis/pacer-docket-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a US federal court docket from PACER records in the free RECAP archive, with case name, docket number, court and the 30 most recent docket entries, their filing dates, docket text and document links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pacer-docket-details/
 - Documentation: https://dataguru.cc/documentation/pacer-docket-details/
@@ -121,7 +121,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search US federal court filings from PACER records in the free RECAP archive by keyword, court, case name, docket number, party or filing date and get up to 20 of the newest matching documents with case names, courts, filing dates, text excerpts and docket links.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pacer-docket-search/
 - Documentation: https://dataguru.cc/documentation/pacer-docket-search/

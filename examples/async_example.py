@@ -1,8 +1,8 @@
 """PACER scraper API: asyncio + httpx example.
 
 Runs DataGuru's PACER APIs and prints the JSON they return:
-  - PACER Docket Details: $0.0022 per successful request ($2.20 per 1,000)
-  - PACER Docket Search: $0.0012 per successful request ($1.20 per 1,000)
+  - PACER Docket Details: $0.0006 per successful request ($0.60 per 1,000)
+  - PACER Docket Search: $0.0006 per successful request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
