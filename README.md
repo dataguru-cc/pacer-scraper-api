@@ -45,7 +45,7 @@ Get a US federal court docket from PACER records in the free RECAP archive, with
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pacer-docket-details/
 - Documentation: https://dataguru.cc/documentation/pacer-docket-details/
 
@@ -122,7 +122,7 @@ Search US federal court filings from PACER records in the free RECAP archive by 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/pacer/dockets/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/pacer-docket-search/
 - Documentation: https://dataguru.cc/documentation/pacer-docket-search/
 
